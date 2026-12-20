@@ -2020,7 +2020,7 @@
           }
         ],
         "version": "2.3.0",
-        "title": "Main Request Data Flow",
+        "title": "Web App STRIBE Model ",
         "description": "",
         "thumbnail": "./public/content/images/thumbnail.stride.jpg",
         "diagramType": "STRIDE",
